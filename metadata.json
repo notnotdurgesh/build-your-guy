@@ -1,0 +1,5 @@
+{
+  "name": "StyleVision AI",
+  "description": "A virtual stylist app that uses AI to visualize different hairstyles and beard styles on your face.",
+  "requestFramePermissions": ["camera"]
+}
